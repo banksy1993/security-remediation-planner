@@ -81,6 +81,6 @@ Keep real customer findings and reports outside public repositories. The ignored
 - [Tests](tests/test_remediation_planner.py)
 - [GitHub Actions configuration](.github/workflows/tests.yml) for Python 3.11, 3.12, and 3.13
 
-Local validation: 23 tests passed on Python 3.12.16. Hosted CI results are not claimed until the workflow runs after publication.
+Local validation: 23 tests passed on Python 3.12.16. [GitHub Actions](https://github.com/banksy1993/security-remediation-planner/actions/runs/49012799052) passed all 23 tests and sample report generation on Python 3.11, 3.12, and 3.13.
 
 Developed with AI assistance and checked with automated tests and synthetic data. This is a portfolio prototype; no customer deployment, verified remediation, or measured business savings are claimed.
